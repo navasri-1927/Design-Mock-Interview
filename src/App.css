@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #eef4ff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.main-container {
+  display: flex;
+  background: white;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* LEFT CARD */
+.left-card {
+  width: 260px;
+  padding: 25px;
+  border-radius: 25px;
+  background: linear-gradient(180deg, #6a5af9, #4b28d0);
+  text-align: center;
+  color: white;
+}
+
+.left-card h3 {
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+.score-circle {
+  width: 150px;
+  height: 150px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-circle h1 {
+  font-size: 55px;
+}
+
+.score-circle p {
+  opacity: 0.8;
+}
+
+.left-card h2 {
+  margin-top: 20px;
+  font-size: 26px;
+}
+
+.description {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* RIGHT CARD */
+.right-card {
+  padding: 20px 30px;
+  margin-left: 30px;
+}
+
+.summary-box {
+  width: 260px;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.reaction {
+  background: #ffecec;
+  color: #e25959;
+}
+
+.memory {
+  background: #fff6d9;
+  color: #e3b300;
+}
+
+.verbal {
+  background: #e9fff1;
+  color: #2cad6d;
+}
+
+.visual {
+  background: #eaf0ff;
+  color: #3b6be8;
+}
+
+.continue-btn {
+  width: 100%;
+  padding: 14px;
+  background: #1c1f29;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background: #000;
+}
